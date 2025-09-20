@@ -1,0 +1,171 @@
+body{
+    margin: 0;
+}
+
+.body{
+    display: flex;
+}
+
+.left-page{
+    background-color: #fff;
+    width: 105vh;
+    height: 100vh;
+    display: block;
+    align-content: center;
+    text-align: center;
+}
+
+/* .left-page::before{
+    content: '';
+    position: absolute;
+    width: inherit;
+    height: inherit;
+    background-color: rgba(0, 0, 0, 0.616);
+} */
+
+.left-page img{
+    width: 40vh;
+    height: 40vh;
+    /* position: relative;
+    top: -40vh; */
+}
+
+.right-page{
+    width: 50%;
+    height: 100vh;
+    background-color: #206632;
+    display: block;
+    text-align: center;
+    align-content: center;
+    line-height: 5vh;
+    font-family: satoshi;
+}
+
+.right-page input{
+    width: 50vh;
+    height: 6vh;
+    margin-bottom: 5vh;
+    outline: none;
+    border-radius: 2px;
+    border: 2px solid #206632;
+    font-size: 2.2vh;
+}
+
+form{
+    padding-top: 10vh;
+    width: 70vh;
+    height: 60vh;
+    background-color: #fff;
+    box-shadow: 0px 4px 8px 0 rgba(94, 89, 89, 0.733);
+    margin: auto;
+    border-radius: 10px;
+}
+
+form h1,h2{
+    font-family: satoshi;
+    color: #206632;
+}
+
+h2[id=overlay]{
+    position: relative;
+    width: 80vh;
+    top: 91vh;
+    z-index: 3;
+    color: #fff;
+    margin: auto;
+    text-align: center;
+}
+
+h2 p{
+    font-size: 2.2vh;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-weight: 200;
+}
+
+form select{
+    width: 20vh;
+    height: 6vh;
+    outline: none
+}
+
+form select option:hover{
+    background-color: rgb(34, 119, 12);
+    color: #fff;
+}
+
+form button{
+    width: 30vh;
+    height: 6vh;
+    background-color: #206632;
+    color: #fff;
+    border: none;
+    border-radius: 7px;
+    margin-top: 8vh;
+    font-family: satoshi;
+    font-size: 2.2vh;
+}
+
+form button:hover{
+    cursor: pointer;
+    transform: scale(1.1);
+    transition: ease-in-out 0.5s;
+}
+
+video, .video{
+    width: 100%;
+    background-color: black;
+    justify-content: center;
+    align-content: center;
+}
+
+.video::before{
+    content: '';
+    position: absolute;
+    width: inherit;
+    height: 125vh;
+    background-color: rgba(0, 0, 0, 0.616);
+}
+
+table{
+    margin: auto;
+    width: 150vh;
+    height: 10vh;
+    padding: 2vh;
+    color: #206632;
+    font-family: satoshi;
+    overflow: hidden;
+    border: 1px solid #206632;
+}
+
+th, td{
+    background-color: #c3eeceb7;
+    justify-content: space-evenly;
+    font-weight: 100;
+    padding: 2vh;
+    text-align: center;
+}
+
+#topic{
+    background-color: #a9f8bdb7;
+    border-left: 1px solid #206632;
+    border-bottom: none;
+}
+
+#head{border-left: 1px solid #206632;border-bottom: 1px solid #206632;}
+#header{border-bottom: 1px solid #206632;}
+
+.students{
+    height: 100vh;
+    border-top: 4px solid #206632;
+    padding-top: 10vh;
+    overflow: auto;
+    margin-bottom: 20vh;
+}
+
+#palm-logo{
+    width: 50vh;
+    height: 50vh;
+    position: absolute;
+    left: 38%;
+    margin-top: 48vh;
+}

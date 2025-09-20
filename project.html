@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Email</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <script src="script.js"></script>
+    <div class="body">
+    <div class="left-page">
+        <img src="PUC-Logo.png" alt="Palm Logo">
+        <br>
+        <h2>
+            Palm University College
+        </h2>
+    </div>
+    
+    <div class="right-page">
+        <form id="myForm">
+            <h1>Email Generator</h1>
+            <input type="text" placeholder="Enter the first name" id="firstname">
+            <br>
+            <input type="text" placeholder="Enter the second name" id="secondname">
+            <br>
+            <label for="courses">Select Course: </label>
+            <select id="course">
+                <option value="none"></option>
+                <option value="Computer Science" id="course">CS</option>
+                <option value="Business Informarion Technology">BIT</option>
+                <option value="Business Administration">BA</option>
+            </select>
+            <br>
+            <button type="button" onclick="addTableRow()">Submit</button>
+            <button type="button" onclick="sortTable()">Sort</button>
+        </form>
+    </div>
+    </div>
+
+    <div class="students">
+    <center>
+    <table cellspacing="0" style="padding: 0;" id="myTable">
+        <tr id="topic">
+            <th id="header"><b>FIRSTNAME</b></th> 
+            <th id="head"><b>LASTNAME</b></th>
+            <th id="head"><b>COURSE</b></th>
+            <th id="head"><b>EMAIL</b></th>
+            <th id="head"><b>INDEX NUMBER</b></th>
+        </tr>
+        <tr>
+            <th id="firstname">Samuel</th>
+            <th id="secondname">Bannor</th>
+            <th id="Courses">Computer Science</th>
+            <th id="email">sbannor@palm.edu.gh</th>
+            <th id="index">PU/CS/2023/002</th>
+        </tr>
+        
+    </table>
+    </center>
+    </div>
+    <div class="video">
+        <img src="PUC-Logo.png" alt="Palm Logo" id="palm-logo">
+        <br>
+        <h2 id="overlay">
+            Palm University College
+            <br>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Ex, laborum placeat labore eos impedit
+                tenetur harum quidem doloribus nesciunt,
+                officia a quasi nam exercitationem quibusdam dolorem voluptatum! Earum, iusto quod?
+                Lorem ipsum dolor sit amet consectetur adipisicing elit. Rem reiciendis illum ad fugit vitae minima?
+                doloribus nesciunt,
+                officia a quasi nam exercitationem quibusdam dolorem voluptatum! Earum, iusto quod?
+                doloribus nesciunt,
+            </p>
+        </h2>
+    <video width="1500" height="600" autoplay muted="none">
+        <source src="videoplayback.mp4" type="video/mp4">
+        <source src="movie.ogg" type="video/ogg">
+      Your browser does not support the video tag.
+      </video>
+    </div>
+</body>
+</html>
